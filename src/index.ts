@@ -1,2 +1,2 @@
-export * from './Timestamp'
-export * from './types'
+export * from './Timestamp.js'
+export * from './types.js'

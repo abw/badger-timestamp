@@ -7,7 +7,7 @@ import {
   TimestampMilliseconds,
   TimestampOptions, TimestampParts, TimestampProps, TimestampSource,
   TimestampUnix
-} from './types'
+} from './types.js'
 
 const MATCH_DATE  = '(\\d{4})\\D(\\d{1,2})\\D(\\d{1,2})'
 const MATCH_TIME  = '(\\d{1,2})\\D(\\d{2})\\D(\\d{2})'
