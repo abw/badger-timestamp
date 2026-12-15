@@ -89,8 +89,9 @@ export class Timestamp {
         this.parts = parseDate((ts as TimestampMilliseconds).ms)
       }
       else {
-        // object containing year, month, day, etc.
-        this.parts = ts as TimestampParts
+        // object containing year, month, day, etc., which is copied so
+        // that changing this timestamp doesn't change the object
+        this.parts = { ...ts as TimestampParts }
       }
     }
     else {
@@ -103,7 +104,7 @@ export class Timestamp {
    * @return {Timestamp} - new `Timestamp` object
    */
   copy(): Timestamp {
-    return new Timestamp(this.parts)
+    return new Timestamp(this, this.props)
   }
 
   //--------------------------------------------------------------------------
